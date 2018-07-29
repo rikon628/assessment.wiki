@@ -3,3 +3,7 @@
 
 ### 制約事項
 Chrome でしか動作しません。
+
+### 診断結果
+[こちら](https://github.com/rikon628/assessment/wiki/Results)
+
